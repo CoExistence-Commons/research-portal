@@ -1,0 +1,19 @@
+{
+  "accepted_commit": "69499754310d92ba81eaced852d217d6e7a67a77",
+  "source_tree": "ee192839df72d786887505e98f14d1e53fbf976d",
+  "records": 8921,
+  "questions": 8578,
+  "sections": 17,
+  "subtopics": 325,
+  "methodology_version": "0.11",
+  "html_pages": 8925,
+  "approved_contexts": 342,
+  "approved_scenarios": 17,
+  "total_editorial_versions": 359,
+  "private_drafts_loaded": false,
+  "logo_installed": true,
+  "format": "coex-pages-release-v1",
+  "base_url": "https://coexistence-commons.github.io/research-portal/",
+  "generated_from_approved_git": true,
+  "public_deployment_performed": false
+}
